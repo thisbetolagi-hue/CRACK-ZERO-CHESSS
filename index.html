@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>CRACK ZERO CHESS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand">♟ CRACK ZERO <span>CHESS</span></div>
+      <div class="sub">Main catur lawan AI atau teman secara online</div>
+    </header>
+    <section class="menu" id="menu">
+      <button id="aiBtn" class="primary">Main lawan AI</button>
+      <button id="createBtn">Buat room online</button>
+      <div class="join">
+        <input id="roomInput" maxlength="6" placeholder="Kode room teman" autocomplete="off">
+        <button id="joinBtn">Gabung room</button>
+      </div>
+      <p class="hint">Satu pemain membuat room, lalu membagikan kode kepada temannya.</p>
+      <p class="connection" id="connection">Menghubungkan ke server...</p>
+    </section>
+    <section class="game hidden" id="game">
+      <div class="game-top">
+        <div>
+          <div class="mode" id="modeLabel">GAME</div>
+          <div class="status" id="status">Menunggu...</div>
+        </div>
+        <button id="menuBtn" class="small">Menu</button>
+      </div>
+      <div class="roomline" id="roomLine"></div>
+      <div class="board-wrap">
+        <div class="coords files"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
+        <div class="board" id="board" aria-label="Papan catur"></div>
+        <div class="coords ranks"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+      </div>
+      <div class="bottom">
+        <div id="feedback" class="feedback">Pilih bidak, lalu pilih kotak tujuan.</div>
+        <button id="newBtn" class="primary">Mulai ulang</button>
+      </div>
+    </section>
+    <footer>CRACK ZERO CHESS · Online edition</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

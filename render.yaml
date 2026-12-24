@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: crack-zero-chess-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_ORIGIN
+        value: "*"
+      - key: AI_THINK_TIME
+        value: "0.25"
